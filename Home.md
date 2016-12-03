@@ -1,1 +1,1 @@
-test
+https://poppo-private-account@github.com/poppo-local-server/test.git
